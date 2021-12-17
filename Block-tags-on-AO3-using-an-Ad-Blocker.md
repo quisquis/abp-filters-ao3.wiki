@@ -17,3 +17,7 @@ To block exact tags, put them in a statement like this:
 * This statement blocks the ‘Angst’ tag. (Or ‘angst’ - the ‘i’ option makes it case insensitive.) It doesn’t block ‘No Angst‘.
 * We’re also blocking ‘Hurt/No Comfort’ to show how special characters look with this method. You have to replace spaces with %20, forward slashes with \*s\*, question marks with \*q\*, periods with \*d\*, and hashtags with \*h\*.
 * If you’re on desktop you can Right Click - Inspect the tag, and just copy how it looks there.
+
+## Importing as a custom filter list
+
+If your ad blocker doesn’t have a place to copy-paste your statements, check if it has a place where you can  import custom filters. With this method, you’ll have to make your own filter list and  upload it somewhere like google drive or github. Check out the example [here](https://github.com/quisquis/abp-filters-ao3/blob/main/block-by-rating.txt) that blocks fics with a mature or explicit rating, and a couple of links [here](https://github.com/quisquis/abp-filters-ao3/wiki/Further-reading) that walk you through how to make your own.
