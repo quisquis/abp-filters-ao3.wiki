@@ -49,4 +49,4 @@ Pros:
 
 Cons:
 
-* Not as many features as actual extensions like AO3 Savior and AO3rdr
+* Not as many features as browser extensions like AO3 Savior and AO3rdr
