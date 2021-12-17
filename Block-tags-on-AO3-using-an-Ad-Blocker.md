@@ -39,3 +39,14 @@ If your ad blocker doesn’t have a place to copy-paste your statements, check i
 **Block comments with specific keywords**
 
 `archiveofourown.org#?#li.comment:-abp-has(blockquote:-abp-contains(/Block This Phrase/))`
+
+## Pros and Cons
+
+Pros:
+
+* Works on desktop and mobile (as long as your ad blocker does)
+* If you already have an ad blocker, you don’t have to download any other apps
+
+Cons:
+
+* Not as fancy as actual extensions like AO3 savior and Ao3rdr. (I’m pretty sure they let you do stuff like toggle works between blocked and unblocked, and tell you which tags are blocking specific stories.)
