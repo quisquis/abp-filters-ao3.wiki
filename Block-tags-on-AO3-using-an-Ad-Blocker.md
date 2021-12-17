@@ -44,7 +44,7 @@ If your ad blocker doesn’t have a place to copy-paste your statements, check i
 
 Pros:
 
-* Works on desktop and mobile (as long as your ad blocker does)
+* Works on desktop and mobile
 * If you already have an ad blocker, you don’t have to download any other apps
 
 Cons:
