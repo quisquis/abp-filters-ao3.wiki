@@ -21,3 +21,21 @@ To block exact tags, put them in a statement like this:
 ## Importing as a custom filter list
 
 If your ad blocker doesn’t have a place to copy-paste your statements, check if it has a place where you can  import custom filters. With this method, you’ll have to make your own filter list and  upload it somewhere like google drive or github. Check out the example [here](https://github.com/quisquis/abp-filters-ao3/blob/main/block-by-rating.txt) that blocks fics with a mature or explicit rating, and a couple of links [here](https://github.com/quisquis/abp-filters-ao3/wiki/Further-reading) that walk you through how to make your own.
+
+## Block other stuff
+
+**Block by rating**
+
+`archiveofourown.org#?#li.group:-abp-has(span.rating-mature, span.rating-explicit)`
+
+**Block by author**
+
+`archiveofourown.org#?#li.group:-abp-has(a[rel~="author"][href*="/BlockThisAuthor/"])`
+
+**Block comments by specific users**
+
+`archiveofourown.org#?#li.comment:-abp-has(a[href*="/BlockThisCommenter/"])`
+
+**Block comments with specific keywords**
+
+`archiveofourown.org#?#li.comment:-abp-has(blockquote:-abp-contains(/Block This Phrase/))`
