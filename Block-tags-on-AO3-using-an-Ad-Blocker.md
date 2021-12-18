@@ -36,6 +36,8 @@ If your ad blocker doesn’t have a place to copy-paste your statements, check i
 
 `archiveofourown.org#?#li.comment:-abp-has(a[href*="/BlockThisCommenter/"])`
 
+`archiveofourown.org#?#li.comment:-abp-has(h4:-abp-contains(/BlockThisGuest/))`
+
 **Block comments with specific keywords**
 
 `archiveofourown.org#?#li.comment:-abp-has(blockquote:-abp-contains(/Block This Phrase/))`
